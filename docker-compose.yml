@@ -1,0 +1,11 @@
+services:
+  corn:
+    build: .
+    restart: unless-stopped
+    stdin_open: true
+    tty: true
+    environment:
+      TZ: "Asia/Shanghai"
+      HRM_BASE_URL: "http://172.22.236.90"
+    volumes:
+      - ./data:/app/data
