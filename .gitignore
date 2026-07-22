@@ -1,0 +1,10 @@
+inform.py
+openclaw-weixin/
+data/
+__pycache__/
+*.pyc
+.venv/
+qr.png
+checkin
+checkout
+script.py
